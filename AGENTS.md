@@ -719,7 +719,8 @@ projection, beside the tree the projection built. `pnpm test:dom` runs it;
   one. `E2E_DOM_INTAKES=web,bidi-chromium` runs only the intakes named;
   web always runs, as the reference.
 - A change to the reader (`packages/dom/src/in-page/read-semantics.ts`) or
-  projection (`observation.ts`, `read.ts`) runs it before the PR.
+  projection (`packages/dom/src/project.ts`, and each engine's frame walk in
+  `observation.ts` and `read.ts`) runs it before the PR.
 
 ## Cross-checking the web engine's tree
 
